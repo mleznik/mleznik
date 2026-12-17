@@ -25,7 +25,8 @@ h3{font-size:clamp(24px,2vw,30px);letter-spacing:-.035em;color:var(--ink);margin
 .job p{grid-column:2;margin:0;font-size:16px}
 .paper{display:grid;grid-template-columns:32px minmax(0,1fr) 30px;overflow-wrap:anywhere;gap:10px;padding:26px 0;cursor:pointer}
 .paper:first-child{padding-top:6px}
-.paper:after{content:'↗';font:24px Arial;text-align:right;color:var(--accent)}
+.outbound{width:.85em;height:.85em;vertical-align:-.02em}
+.paper .outbound{font-size:24px;justify-self:end;color:var(--accent)}
 .meta{padding-top:5px;letter-spacing:0}
 .more{display:inline-block;margin-top:30px}
 #bar{display:grid;grid-template-columns:58% 42%;background:#351917;color:#fff4e7;align-items:center}
@@ -153,7 +154,7 @@ canvas{width:100%;margin:16px 0 -12px}
 footer{flex-wrap:wrap}
 @media(max-width:500px){
   .paper{grid-template-columns:1fr auto;gap:8px}
-  .paper::after{grid-area:1/2}
+  .paper .outbound{grid-area:1/2}
   .paper div{grid-column:1/-1}
   .paper h3{font-size:21px}
 }
