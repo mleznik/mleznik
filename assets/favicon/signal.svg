@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="wave">
+      <stop stop-color="#ab91ff"/>
+      <stop offset="1" stop-color="#67f6fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="#10131e"/>
+  <path d="M4 23C7 23 7 8 10 8S13 19 16 19 19 8 22 8 25 23 28 23"
+        fill="none" stroke="url(#wave)" stroke-width="3.6" stroke-linecap="round"/>
+</svg>

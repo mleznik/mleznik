@@ -1,588 +1,77 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en" class="signal">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mark Leznik</title>
-
-  <!--
-    - favicon
-  -->
-  <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mark Leznik — Transformation Manager and AI Engineer</title>
+  <meta name="description" content="Mark Leznik’s work in AI for insurance, research on synthetic time series and time behind the bar.">
+  <meta name="theme-color" content="#090b12">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/signal.svg">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/script.js"></script>
 </head>
-
-<body>
-
-  <!--
-    - #MAIN
-  -->
-
+<body id="top">
+  <header><a class="logo" href="#top" aria-label="Mark Leznik">ML<span>.</span></a>
+  <nav><a href="#work">Work</a><a href="#research">Research</a><a href="#bar">Behind the bar</a></nav>
+  <a class="cv" href="assets/cv/cv_mark.pdf" target="_blank" rel="noopener noreferrer">View CV ↗</a></header>
   <main>
-
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/mlez.png" alt="Mark Leznik" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Mark Leznik">Mark Leznik</h1>
-
-          <p class="title">Transformation Manager,<br>AI Engineer</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Info</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Munich, Bavaria, Germany</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="./assets/cv/cv_mark.pdf" target="_blank" class="social-link">
-              <ion-icon name="document-attach"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://scholar.google.de/citations?user=WFZaYYAAAAAJ&hl=de&oi=ao" target="_blank" class="social-link">
-              <ion-icon name="logo-google"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/mleznik/" target="_blank" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-          
-          <li class="social-item">
-            <a href="https://github.com/mleznik" target="_blank" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Selected Publications</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Bartending</button>
-          </li>
-
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            I am a consultant and data scientist, specializing on emerging technology topics in the insurance industry. Prior to that I was a researcher, gaining over 10 years of combined experience in industry R&D and
-            academic research environments. With a computer science and computer engineering background, I have a comprehensive understanding and 
-            knowledge of the machine learning applications development life cycle, from data acquisition, storage, reproducible deployment and evaluation,
-            as well as a publication track record in these topics. 
-          </p>
-
-          <p>
-            In my job as a consultant, I design and develop GenAI solutions of various scenarios in and around the insurance services landscape.
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-
-          
-
-          <h3 class="h3 service-title">What i'm doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/ai-repro.svg" alt="camera icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Consultant</h4>
-
-                <p class="service-item-text">
-                  For emerging technologies. Currently, my focus lies on GenAI solutions for better productivity & efficiency. </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/ai-phd.svg
-                " alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Computer Science Ph.D.</h4>
-                  
-                <p class="service-item-text">
-                  at Ulm University on the topic of "Synthetic Time Series Workload Generation" using Generative Adversarial Networks
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/ai-car.svg" alt="Web development icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Applied Industry Research</h4>
-
-                <p class="service-item-text">
-                  I was a working research student on the subject of camera based driver's assistance for 7 years at Mercedes Benz Research and Developement 
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/ai-paper.svg" alt="mobile app icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Publications</h4>
-
-                <p class="service-item-text">
-                  I have published on the topic of generative neural networks, time series analysis and reproducible research
-                </p>
-              </div>
-
-            </li>
-
-            
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-      <article class="resume" data-page="selected publications">
-
-        
-        <header>
-          <h2 class="h2 article-title">Publications</h2>
-          
-        </header>
-
-
-        <section class="timeline">          
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="briefcase-outline"></ion-icon>
-            </div>
-
-            
-            <h4 class="h4">All publications on Google Scholar</h4>
-            <li class="social-item">
-              <a href="https://scholar.google.de/citations?hl=de&user=WFZaYYAAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" class="social-link">
-                <img src="./assets/images/scholar.svg" alt="Web development icon" width="40">
-              </a>
-            </li>
-          </div>
-        </section>
-
-
-        <section class="timeline">          
-    
-            <ol class="timeline-list">
-
-              <li class="timeline-item">
-  
-                <h4 class="h4 timeline-item-title">Comprehensive Exploration of Synthetic Data Generation: A Survey</h4>
-                <br />
-                <p class="timeline-text">André Bauer, Simon Trapp, Michael Stenger, Robert Leppich, Samuel Kounev, <b>Mark Leznik</b> , Kyle Chard, Ian Foster</p>
-                <br />
-                <p class="timeline-text">
-                  A huge journal publication diving into various approaches of synthetic data generation.
-                  This work surveys 417 Synthetic Data Generation models over the last decade, providing a comprehensive overview of model types, functionality, and improvements. 
-                  <li class="social-item">
-                    <a href="https://arxiv.org/pdf/2401.02524.pdf" target="_blank" class="social-link">
-                      <img src="./assets/images/pdf.svg" alt="Web development icon" width="20">
-                    </a>
-                  </li>
-                  <br />
-                </p>
-              </li>
-
-              <li class="timeline-item">
-  
-                <h4 class="h4 timeline-item-title">[SoK] The Great GAN Bake Off, An Extensive Systematic Evaluation of Generative Adversarial Network Architectures for Time Series Synthesis</h4>
-                <br />
-                <p class="timeline-text"><b>Mark Leznik</b>, Arne Lochner, Stefan Wesner, Jörg Domaschka</p>
-                <br />
-                <p class="timeline-text">
-                  This work provides a methodologial evaluation of several GAN architectures (LSTM, CNN, Transformer) and showcases a pipeline of objectively evaluating the results of GANs, as well as recognizing "mode collapse"<div class=""></div>
-                  <li class="social-item">
-                    <a href="https://escholarship.org/content/qt33h6w78g/qt33h6w78g.pdf?t=rkajme&v=lg" target="_blank" class="social-link">
-                      <img src="./assets/images/pdf.svg" alt="Web development icon" width="20">
-                    </a>
-                  </li>
-                  <br />
-                </p>
-              </li>
-
-              <li class="timeline-item">
-  
-                <h4 class="h4 timeline-item-title">Same, Same, but Dissimilar: Exploring Measurements for Workload Time-series Similarity</h4>
-                <br />
-                <p class="timeline-text"><b>Mark Leznik</b>, Johannes Grohmann, Nina Kliche, André Bauer, Daniel Seybold, Simon Eismann, Samuel Kounev, Jörg Domaschka</p>
-                <br />
-                <p class="timeline-text">
-                  In this work, we look at numerous measures for comparing time series measurements runs. This allows for a more precise assesment of the underlying data, rather than relying on simple mean and std. deviation evaluation.
-                  <li class="social-item">
-                    <a href="https://dl.acm.org/doi/pdf/10.1145/3489525.3511699" target="_blank" class="social-link">
-                      <img src="./assets/images/pdf.svg" alt="Web development icon" width="20">
-                    </a>
-                  </li>
-                  <br />
-                </p>
-              </li>
-
-              <li class="timeline-item">
-  
-                <h4 class="h4 timeline-item-title">Multivariate Time Series Synthesis Using Generative Adversarial Networks</h4>
-                <br />
-                <p class="timeline-text"><b>Mark Leznik</b>, Patrick Michalsky, Peter Willis, Benjamin Schanzel, Jörg Domaschka</p>
-                <br />
-                <p class="timeline-text">
-                  This is the background paper that provided the foundation for my thesis, we have shown time series synthesis to be a feasible using GANs and LSTMs with more than 500 timesteps.
-                  This work is currently also my most cited paper, as it provides a baseline of time series synthesis using GANs.
-                  
-                  <li class="social-item">
-                    <a href="https://dl.acm.org/doi/pdf/10.1145/3427921.3450257" target="_blank" class="social-link">
-                      <img src="./assets/images/pdf.svg" alt="Web development icon" width="20">
-                    </a>
-                  </li>
-                  <br />
-                </p>
-              </li>
-
-            </ol>
-
-        </section>
-      
-      </article>
-
-       <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="bartending">
-
-        <header>
-          <h2 class="h2 article-title">Bartending</h2>
-        </header>
-
-        <section class="projects">
-
-          <section class="about-text">
-            <p>
-              Throughout my time as a Ph.D. student I have also been working part-time as a bartender.
-              This was a great hobby and outlet.
-              With over 6 years of experience, I started as a barback and server, and worked my way up to bar manager, responsible for over 30 employees.
-              My experience includes menu creation, mixology, bartending classes, tasting workshops. 
-            </p>
-  
-            <p>
-              The culmination of my bartending career was my participation and winning the "Wyborowa Mixing Competition 2021" in Cologne, Germany. 
-              The prize included a trip to Warsaw, Poland, where we toured the Polish Wodka Museum and enjoyed this vibrant city.
-            </p>
-          </section>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value></div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item></button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item></button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item></button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item></button>
-              </li>
-
-            </ul>
-
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/portfolio/pour.jpg" alt="finance" loading="lazy">
-                </figure>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/portfolio/pmartini.jpg" alt="orizon" loading="lazy">
-                </figure>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/portfolio/drink.jpg" alt="fundo" loading="lazy">
-                </figure>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/portfolio/airmail.jpg" alt="brawlhalla" loading="lazy">
-                </figure>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/portfolio/banana.jpg" alt="dsm." loading="lazy">
-                </figure>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/portfolio/grasshopper.jpg" alt="metaspark" loading="lazy">
-                </figure>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <video src="./assets/portfolio/serve.MOV" autoplay muted loop playsinline preload="metadata"></video>
-                </figure>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/portfolio/prize.jpg" alt="task manager" loading="lazy">
-                </figure>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <video src="./assets/portfolio/shake.MP4" autoplay muted loop playsinline preload="metadata"></video>
-                </figure>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
+  <section class="hero">
+  <div class="intro">
+  <div class="identity">
+    <img class="portrait" src="assets/signal/mlez.webp" alt="Mark Leznik" width="96" height="96">
+    <div><div class="label">Transformation Manager and AI Engineer</div>
+    <small>Ulm &amp; Munich, Germany</small></div>
+  </div>
+  <h1>Mark <em>Leznik</em></h1>
+  <p>I turn emerging AI capabilities into production systems for the insurance industry. My background spans a decade of applied research, machine learning and engineering.</p>
+  <div class="links"><a href="https://www.linkedin.com/in/mleznik/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://scholar.google.de/citations?user=WFZaYYAAAAAJ&amp;hl=de" target="_blank" rel="noopener noreferrer">Scholar ↗</a><a href="https://github.com/mleznik/" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+  <canvas aria-hidden="true"></canvas>
+
+  </section>
+  <section class="block" id="work"><h2>Experience</h2><div>
+  <button class="next" aria-label="What’s next? Light up the mountains" aria-pressed="false">What’s next?</button>
+  <article class="job allianz">
+    <span class="meta">2024 — Present</span><div><h3>Allianz Services</h3>Senior Consultant</div>
+    <p>I design and develop generative AI tools for insurance teams.</p>
+  </article>
+  <article class="job ulm">
+    <span class="meta">2018 — 2023</span><div><h3>Ulm University</h3>Research Associate &amp; Lecturer</div>
+    <p>I studied synthetic time series, taught machine learning and supervised student research.</p>
+  </article>
+  <article class="job mercedes">
+    <span class="meta">2011 — 2017</span><div><h3>Mercedes-Benz R&amp;D</h3>Working Research Student</div>
+    <p>I worked on near-infrared image colourisation and camera systems for driver assistance.</p>
+  </article>
+  </div></section>
+  <section class="block" id="impact">
+    <h2>Selected impact</h2>
+    <div>
+      <h3>Project Nemo · Allianz Australia</h3>
+      <p>After a storm cuts power, families can claim for spoiled food. Our team built Allianz’s first agentic AI system to help process those claims in hours instead of days. A claims specialist still makes the final payout decision.</p>
+      <dl>
+        <div><dt>Less time to process and settle food spoilage claims</dt><dd>80%</dd></div>
+        <div><dt>Days from development to launch</dt><dd>&lt;100</dd></div>
+        <div><dt>Consecutive years of Data &amp; AI recognition for the team · <a href="https://lnkd.in/p/dXi6KffD" target="_blank" rel="noopener noreferrer">2025 ↗</a> and <a href="https://lnkd.in/p/dJUHkNtw" target="_blank" rel="noopener noreferrer">2026 ↗</a></dt><dd>2</dd></div>
+      </dl>
+      <div class="links"><a href="https://www.allianz.com/en/mediacenter/news/articles/251103-when-the-storm-clears-so-should-the-claim-queue.html" target="_blank" rel="noopener noreferrer">Read the case study ↗</a><a href="https://www.youtube.com/watch?v=A7rVWtDgg3g" target="_blank" rel="noopener noreferrer">Watch the video ↗</a></div>
     </div>
-
-  </main>
-
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+  </section>
+  <section class="block" id="research"><h2>Selected research</h2><div>
+  <a class="paper" href="https://arxiv.org/pdf/2401.02524.pdf" target="_blank" rel="noopener noreferrer"><span class="meta">01</span><div><h3>Comprehensive Exploration of Synthetic Data Generation: A Survey</h3>We surveyed 417 models to map a decade of synthetic data research.</div></a>
+  <a class="paper" href="https://escholarship.org/content/qt33h6w78g/qt33h6w78g.pdf" target="_blank" rel="noopener noreferrer"><span class="meta">02</span><div><h3>The Great GAN Bake Off</h3>How well do different generative adversarial networks reproduce time series? We compared LSTM, CNN and Transformer architectures.</div></a>
+  <a class="paper" href="https://dl.acm.org/doi/pdf/10.1145/3489525.3511699" target="_blank" rel="noopener noreferrer"><span class="meta">03</span><div><h3>Same, Same, but Dissimilar</h3>We explored how to compare workload traces when averages and standard deviations miss important differences.</div></a>
+  <a class="paper" href="https://dl.acm.org/doi/pdf/10.1145/3427921.3450257" target="_blank" rel="noopener noreferrer"><span class="meta">04</span><div><h3>Multivariate Time Series Synthesis Using Generative Adversarial Networks</h3>We generated sequences spanning more than 500 time steps. This work formed the basis of my doctoral research.</div></a>
+  <a class="more" href="https://scholar.google.de/citations?user=WFZaYYAAAAAJ&amp;hl=de" target="_blank" rel="noopener noreferrer">All publications on Google Scholar ↗</a>
+  </div></section>
+  <section id="bar"><div><h2>Behind the bar</h2>
+  <p>During my PhD, I went from barback to managing a team of over 30 people. In 2021, I won the Wyborowa Mixing Competition in Cologne.</p>
+  <p>Here’s what it taught me about enterprise resilience.</p>
+  <div class="controls"><button aria-label="Previous photo">←</button><output>01 / 07</output><button aria-label="Next photo">→</button></div></div>
+  <img id="photo" src="assets/signal/pour.webp" alt="Mark mixing a drink"></section>
+  </main><footer>
+    <div class="links"><a href="https://www.linkedin.com/in/mleznik/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://scholar.google.de/citations?user=WFZaYYAAAAAJ&amp;hl=de" target="_blank" rel="noopener noreferrer">Scholar ↗</a><a href="https://github.com/mleznik/" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div><a href="#top">Back to top ↑</a></footer>
 </body>
-
 </html>
